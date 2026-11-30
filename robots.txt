@@ -2,3 +2,5 @@ User-agent: *
 Allow: /
 Disallow: /hesap.html
 Disallow: /portal/
+
+Sitemap: https://reynastr.com/sitemap.xml
