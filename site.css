@@ -419,3 +419,22 @@ html:is(:lang(de),:lang(ru),:lang(fr),:lang(es)) .hero h1{font-size:clamp(50px,m
 .mail{display:block;width:fit-content;margin:0 0 18px;font-size:clamp(17px,1.5vw,21px);font-weight:500;text-underline-offset:4px}.mail:hover{color:var(--yellow)}
 .who-stats dd{font-size:clamp(30px,3.3vw,58px)}
 .facts b{white-space:nowrap;font-size:clamp(30px,3.2vw,54px)}
+/* v20 */
+.who-founder img{filter:none;aspect-ratio:5/7;object-position:50% 30%}
+.social{display:flex;flex-wrap:wrap;gap:12px;margin:24px 0 0}
+.social a{display:grid;gap:3px;min-width:150px;padding:13px 18px 12px;border:1px solid currentColor;border-bottom-width:1px;text-decoration:none;font-weight:600;transition:background .2s,color .2s,border-color .2s}
+.social a small{font-weight:400;font-size:13px;opacity:.7}
+.social a:hover{background:var(--yellow);border-color:var(--yellow);color:var(--ink)}
+@media(min-width:901px) and (max-width:1320px){
+ .menu{display:block;order:3;margin-left:0}
+ .top nav{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;align-items:flex-start;gap:20px;padding:26px var(--pad) 32px;background:var(--ink);font-size:18px;border-bottom:1px solid #f3f1eb24;margin:0}.top nav.open{display:flex}
+}
+.top nav a{white-space:nowrap}
+.top nav{gap:clamp(16px,1.6vw,34px)}
+@media(max-width:900px){.top nav{gap:20px}}
+@media(min-width:901px) and (max-width:1320px){.top nav{gap:20px}}
+@media(min-width:1321px) and (max-width:1439px){
+ :is(:lang(fr),:lang(es),:lang(ru),:lang(en)) .menu{display:block;order:3;margin-left:0}
+ :is(:lang(fr),:lang(es),:lang(ru),:lang(en)) .top nav{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;align-items:flex-start;gap:20px;padding:26px var(--pad) 32px;background:var(--ink);font-size:18px;border-bottom:1px solid #f3f1eb24;margin:0}
+ :is(:lang(fr),:lang(es),:lang(ru),:lang(en)) .top nav.open{display:flex}
+}
